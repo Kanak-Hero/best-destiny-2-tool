@@ -15,7 +15,7 @@
 | **Price** | Free |
 
 <p align="center">
-  <a href="https://share.google/fnha7S9UqGcyOgma8"><strong>⬇️ Download Destiny 2 Tool — Free</strong></a>
+  <a href="https://share.google/4bYDv3gGPA8NcftiS"><strong>⬇️ Download Destiny 2 Tool — Free</strong></a>
 </p>
 
 ## 💡 Usage Tips
