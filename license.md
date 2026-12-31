@@ -177,6 +177,6 @@ the game's latest patch, check back.
 
 ---
 
-*best-destiny-2-tool · Updated 2026-12-30 · Shared under the MIT License*
+*best-destiny-2-tool · Updated 2026-12-31 · Shared under the MIT License*
 
-<!-- rev 2026-12-30 -->
+<!-- rev 2026-12-31 -->
